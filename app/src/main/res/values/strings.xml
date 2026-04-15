@@ -1,0 +1,29 @@
+<resources>
+    <string name="app_name">家務管理</string>
+    <string name="title_home">今日家務總覽</string>
+    <string name="title_pending_chores">家務</string>
+    <string name="title_completed_chores">已完成家務</string>
+    <string name="title_penalty">手動扣分</string>
+    <string name="title_ranking">本月排行榜</string>
+    <string name="title_calendar">月曆</string>
+    <string name="hint_penalty">例如：10</string>
+    <string name="hint_new_chore">例如：洗窗戶</string>
+    <string name="action_deduct_score">扣分</string>
+    <string name="action_complete">完成</string>
+    <string name="action_claim">認領 / 接手</string>
+    <string name="action_add_symbol">+</string>
+    <string name="action_confirm">確認</string>
+    <string name="action_cancel">取消</string>
+    <string name="action_close">關閉</string>
+    <string name="status_waiting_for_owner">等待目前認領人完成</string>
+    <string name="welcome_guest">歡迎：訪客身分</string>
+    <string name="welcome_user">歡迎：%1$s身分</string>
+    <string name="login_title">請選擇登入身分</string>
+    <string name="login_subtitle">登入後再進入家務管理頁面</string>
+    <string name="action_enter_app">進入家務管理</string>
+    <string name="monthly_summary">每天 22:00 會自動結算。專責家務逾時未完成會扣 10 分，22:00 到 24:00 補完成可加回；22:00 後完成別人的專責家務可額外加 5 分。</string>
+    <string name="swipe_hint">首頁可左右滑動，往左滑可以切到月曆頁。</string>
+    <string name="calendar_hint">點選日期後，會跳出當天每個人完成的家事紀錄。</string>
+    <string name="dialog_add_chore_title">要新增什麼家務？</string>
+    <string name="dialog_calendar_title">%1$s 的完成紀錄</string>
+</resources>
